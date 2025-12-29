@@ -1,0 +1,50 @@
+/* SONG PAGE */
+.home-bg{
+    background: linear-gradient(
+        rgba(0, 0, 0, 0.75),
+        rgba(0, 0, 0, 0.75)
+    ), url("https://media.istockphoto.com/id/2155402418/photo/studio-microphone-and-headphones-on-black-background-with-copy-space-sound-recording.jpg?s=612x612&w=0&k=20&c=MMjhVLcsW-mQDyfqBS5_K50rP-fwQTYD0nr7Vg1TC6o=");
+    background-size: cover;
+    background-position: center;
+    min-height: 100vh;
+    color: white;
+}
+.song-container {
+    width: 70%;
+    margin: 50px auto;
+}
+
+.section-title {
+    margin-bottom: 25px;
+}
+
+/* SONG CARD */
+.song-card {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    background: rgba(31, 31, 31, 0.9);
+    padding: 15px 20px;
+    border-radius: 10px;
+    margin-bottom: 15px;
+}
+
+.song-name {
+    width: 150px;
+    font-weight: bold;
+}
+
+.song-card audio {
+    width: 300px;
+}
+
+/* FAVORITE ICON */
+.fav {
+    font-size: 22px;
+    cursor: pointer;
+    transition: transform 0.2s;
+}
+
+.fav:hover {
+    transform: scale(1.3);
+}

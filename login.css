@@ -1,0 +1,58 @@
+body {
+   
+    background: linear-gradient(
+        rgba(0, 0, 0, 0.75),
+        rgba(0, 0, 0, 0.75)
+    ), url("https://img.freepik.com/free-vector/vector-abstract-musical-background-vector-illustration_206725-624.jpg?semt=ais_hybrid&w=740&q=80");
+    background-size: cover;
+    background-position: center;
+    min-height: 100vh;
+    color: white;
+}
+
+.container {
+    width: 300px;
+    margin: 100px auto;
+    background: #1f1f1f;
+    padding: 20px;
+    border-radius: 8px;
+    text-align: center;
+    background-image: url("https://t3.ftcdn.net/jpg/07/16/68/02/360_F_716680208_zbvl2W3pOjMKJcJu8sDLJkRmrd2lJtsx.jpg");
+}
+
+input, button {
+    width: 90%;
+    padding: 10px;
+    margin: 10px 0;
+    border-radius: 5px;
+    border: none;
+}
+
+button {
+    background: #1db954;
+    color: white;
+    font-weight: bold;
+    cursor: pointer;
+}
+
+a {
+    color: #1db954;
+    text-decoration: none;
+}
+
+.header {
+    background: #1db954;
+    padding: 15px;
+    text-align: center;
+}
+
+.music-list {
+    padding: 20px;
+}
+
+.song {
+    background: #1f1f1f;
+    margin: 10px 0;
+    padding: 10px;
+    border-radius: 5px;
+}
